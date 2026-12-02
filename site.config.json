@@ -1,0 +1,18 @@
+{
+  "siteName": "Launch Online News",
+  "companyName": "Launch Online",
+  "companyCode": "LO",
+  "siteUrl": "https://news.launchonline.net",
+  "routePrefix": "/news/",
+  "description": "News and updates from Launch Online.",
+  "language": "en",
+  "colors": {
+    "ink": "#142b36",
+    "accent": "#247861",
+    "paper": "#f6f5f0"
+  },
+  "logoPath": "",
+  "githubOwner": "editnew-git",
+  "githubRepo": "launchonline-news",
+  "slackChannel": "pressly_launchonline"
+}
