@@ -3,6 +3,7 @@
   "companyName": "Launch Online",
   "companyCode": "LO",
   "siteUrl": "https://news.launchonline.net",
+  "sectionLabel": "Stories",
   "routePrefix": "/news/",
   "description": "News and updates from Launch Online.",
   "language": "en",
