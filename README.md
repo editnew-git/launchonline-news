@@ -36,9 +36,9 @@ repository, hosting, root domain or subdomain, Slack access, shared Release Log,
 n8n synchronization, durable images, optional video delivery, and acceptance checks.
 
 The shared internal collection must remain `src/content/news/`. The public route
-is configured separately. The installed Pressly CLI returns `/stories/{slug}/`
-for company code `SSB` and `/news/{slug}` for other companies; the site accepts the
-corresponding route and canonicalizes it with a trailing slash.
+is configured separately. Pressly registers the archive path at setup. A reviewed
+change to `sectionLabel` renames the archive while its registered `routePrefix`
+and article links stay stable.
 
 `examples/` contains reference material outside the public content collection.
 Do not copy a sample into production as an approved article.
