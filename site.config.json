@@ -3,14 +3,14 @@
   "companyName": "Launch Online",
   "companyCode": "LO",
   "siteUrl": "https://news.launchonline.net",
-  "sectionLabel": "Stories",
+  "sectionLabel": "News",
   "routePrefix": "/news/",
-  "description": "News and updates from Launch Online.",
+  "description": "News, practical guidance, and company updates from Launch Online—the structured accelerator for turning ideas into fully operational online businesses.",
   "language": "en",
   "colors": {
-    "ink": "#142b36",
-    "accent": "#247861",
-    "paper": "#f6f5f0"
+    "ink": "#1C0B2E",
+    "accent": "#F5A300",
+    "paper": "#FFFFFF"
   },
   "logoPath": "",
   "githubOwner": "editnew-git",

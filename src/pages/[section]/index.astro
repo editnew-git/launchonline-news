@@ -9,7 +9,7 @@ const tags = [...new Set(stories.flatMap(story => story.data.tags))].sort();
 ---
 <SiteLayout title={site.sectionLabel} description={`Browse ${site.sectionLabel} by topic or search the archive.`}>
   <div class="shell archive">
-    <header class="page-header"><p class="eyebrow">The archive</p><h1>{site.sectionLabel}<span class="hero-dot" aria-hidden="true">.</span></h1><p>Ideas, updates, and discoveries along the way.</p></header>
+    <header class="page-header"><p class="eyebrow">Launch Online editorial</p><h1>{site.sectionLabel}<span class="hero-dot" aria-hidden="true">.</span></h1><p>Company updates, launch guidance, and practical perspectives on building the systems behind an online business.</p></header>
     {stories.length > 0 && <form class="filters" role="search" data-filters hidden>
       <div><label for="story-search">Search articles</label><input id="story-search" type="search" placeholder="A topic, a project, a story…" autocomplete="off" /></div>
       <div><label for="topic-filter">Topic</label><select id="topic-filter"><option value="">All topics</option>{tags.map(tag => <option value={tag}>{tag.replaceAll('-', ' ')}</option>)}</select></div>

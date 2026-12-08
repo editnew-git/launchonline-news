@@ -7,13 +7,54 @@ const stories = await publishedStories();
 ---
 <SiteLayout>
   <section class="hero shell">
-    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> The journal</p>
+    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> News, ideas &amp; practical guidance</p>
     <h1>{site.siteName}<span class="hero-dot" aria-hidden="true">.</span></h1>
+    <figure class="hero-artwork"><img src="/images/site/75f9282525b4de2e5dc287cb599a2c884f822d5bb9e83717c1ac395cdb9565c9.png" alt="Abstract connected pathways converging into a bright digital launch point" width="1536" height="768" fetchpriority="high"></figure>
+
     <div class="hero-bottom"><p class="hero-description">{site.description}</p><a class="button" href={site.routePrefix}>{sectionText('Explore stories')} <span aria-hidden="true">↗</span></a></div>
   </section>
   <section class="journal-section shell" aria-labelledby="latest-title">
-    <div class="section-heading"><h2 id="latest-title">{sectionText('Latest stories')}</h2><span class="eyebrow">Notes &amp; perspectives</span></div>
+    <div class="section-heading"><h2 id="latest-title">{sectionText('Latest stories')}</h2><span class="eyebrow">Company updates &amp; launch insights</span></div>
     {stories.length ? <div class="story-grid">{stories.slice(0, 6).map(story => <StoryCard story={story} />)}</div> : <div class="empty-state"><span class="empty-symbol" aria-hidden="true">✳</span><h3>A new chapter begins here.</h3><p>Our first stories are on their way. Check back soon for updates.</p></div>}
     {stories.length > 6 && <div class="browse-more"><a class="button button-outline" href={site.routePrefix}>{sectionText('View all stories')} <span aria-hidden="true">↗</span></a></div>}
   </section>
+  <section class="launch-system" aria-labelledby="system-title">
+    <div class="shell system-intro">
+      <p class="eyebrow">More than a website</p>
+      <div><h2 id="system-title">A complete business launch system.</h2><p>Launch Online is a structured accelerator that takes an idea to execution by establishing the foundation, digital presence, operational systems, and tools needed to operate online.</p><a class="text-link" href="https://launchonline.net/#services">Explore the complete offering <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <figure class="system-artwork shell"><img src="/images/site/5979e2ed332431aa62fab44997e3cddf34f082f66f37b79249f084e47b831ee6.png" alt="Interlocking geometric forms representing connected digital business services" width="1280" height="640" loading="lazy"></figure>
+
+    <div class="shell offering-grid">
+      <article><span>01</span><h3>Business foundation</h3><p>Brand direction, business structure basics, and documented brand standards.</p></article>
+      <article><span>02</span><h3>Core infrastructure</h3><p>Domain setup, business email, and phone and communication systems.</p></article>
+      <article><span>03</span><h3>Digital presence</h3><p>A landing page or website, social media setup, and Google Business Profile setup.</p></article>
+      <article><span>04</span><h3>Systems &amp; operations</h3><p>CRM setup, Google Workspace file organization, and communication tools such as Slack and Zoom.</p></article>
+      <article><span>05</span><h3>Automation &amp; efficiency</h3><p>Social media automation, workflow optimization, and AI tool integration.</p></article>
+      <article><span>06</span><h3>AI-ready business</h3><p>A custom AI agent trained on the business, ongoing support, and future-ready infrastructure.</p></article>
+    </div>
+  </section>
+  <section class="process-section shell" aria-labelledby="process-title">
+    <div class="section-heading"><div><p class="eyebrow">How it works</p><h2 id="process-title">From definition to growth enablement.</h2></div><a href="https://launchonline.net/#howitworks">View the process ↗</a></div>
+    <figure class="process-artwork"><img src="/images/site/a1fa7ddf0f6b9e95047b88a9ab9df9e5971b069c910cf5b9675f37b94a6e46b5.png" alt="Layered upward path illustrating steady online visibility and growth" width="1280" height="640" loading="lazy"></figure>
+
+    <ol class="process-grid">
+      <li><span>Step 1</span><h3>Define &amp; Structure</h3><p>Establish the brand, business foundation, and core requirements.</p></li>
+      <li><span>Step 2</span><h3>Build Infrastructure</h3><p>Set up the systems, tools, and accounts the business depends on.</p></li>
+      <li><span>Step 3</span><h3>Activate Presence</h3><p>Launch the digital footprint across key platforms.</p></li>
+      <li><span>Step 4</span><h3>Optimize &amp; Enable Growth</h3><p>Implement automation, workflows, and AI support systems.</p></li>
+    </ol>
+  </section>
+  <section class="faq-section" aria-labelledby="faq-title">
+    <div class="shell faq-layout">
+      <div><p class="eyebrow">Frequently asked questions</p><h2 id="faq-title">Clear answers before you launch.</h2><p>For more details and the latest information, visit the complete FAQ on the Launch Online website.</p><a class="button button-outline" href="https://launchonline.net/#faq">Visit the full FAQ <span aria-hidden="true">↗</span></a></div>
+      <div class="faq-list">
+        <details><summary>How long does the process take?</summary><p>Most implementations are completed within 3–6 weeks depending on scope.</p></details>
+        <details><summary>Do I need technical knowledge?</summary><p>No. Launch Online handles the setup, structure, and configuration.</p></details>
+        <details><summary>Is a website included?</summary><p>Yes, but as part of a broader system—not as the primary focus.</p></details>
+        <details><summary>Do you provide ongoing support?</summary><p>Yes. Continued optimization and guidance are available post-launch.</p></details>
+      </div>
+    </div>
+  </section>
+
 </SiteLayout>

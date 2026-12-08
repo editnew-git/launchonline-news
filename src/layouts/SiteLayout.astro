@@ -40,10 +40,19 @@ const socialImage = availableImage(image) || availableImage(site.logoPath);
           <a href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>Home</a>
           <a href={site.routePrefix} aria-current={Astro.url.pathname.startsWith(site.routePrefix) ? 'page' : undefined}>{site.sectionLabel}</a>
           <a class="feed-link" href="/rss.xml">RSS <span aria-hidden="true">↗</span></a>
-        </nav>
+        <a href="https://launchonline.net/#services">What We Build</a>
+<a href="https://launchonline.net/#faq">FAQ</a>
+</nav>
       </div>
     </header>
     <main id="main"><slot /></main>
+    <aside class="global-cta" aria-labelledby="global-cta-title">
+      <div class="shell global-cta-inner">
+        <div><p class="eyebrow">Build with structure</p><h2 id="global-cta-title">Ready to turn your idea into a real business?</h2><p>Launch Online brings the strategy, systems, tools, and infrastructure together in one structured launch process.</p></div>
+        <div class="global-cta-actions"><a class="button button-accent" href="https://launchonline.net/#startmylaunch">Start my launch <span aria-hidden="true">↗</span></a><a class="text-link light-link" href="https://launchonline.net/#faq">Read the FAQ <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </aside>
+
     <footer class="site-footer shell">
       <a class="brand" href="/">{site.siteName}</a>
       <p>© {new Date().getFullYear()} {site.companyName}</p>
